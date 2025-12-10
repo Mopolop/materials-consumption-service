@@ -4,6 +4,6 @@ from calculator.views import MaterialConsumptionView, ComputeAsyncView  # <-- и
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('api/calculate/', MaterialConsumptionView.as_view(), name='calculate'),
+    path('api/calculate-material-consumption/', MaterialConsumptionView.as_view(), name='calculate'),
     path('api/compute', ComputeAsyncView.as_view(), name='compute_async'),
 ]
